@@ -10,7 +10,7 @@ APP_CLASS=console
 TARGET=/R4OS/SDK/Toolchains/C/bin/R4CC.R4X
 IMAGE_SCOPE=full
 PACKAGE=R4CODE
-ZIG_MODULE=r4code_cc_core:../../Shared/r4cc_core.zig
+ZIG_MODULE=r4code_cc_core:Shared/r4cc_core.zig
 IMPORT=R4SYS:Query2:2
 IMPORT=R4DESK:Query2:2
 META=memory.profile=build-tool
